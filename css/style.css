@@ -1,0 +1,179 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+/* reusable class for button */
+
+.primary-btn{
+    background-color:#2563eb;
+    color:white;
+    font-weight:600;
+    padding:12px 24px;
+    border:none;
+    border-radius:8px;
+    cursor:pointer;
+    transition:background-color .2s ease;
+    display:block;
+    width:100%;
+
+}
+
+.primary-btn:hover{
+    background:#1d4ed8;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* align item vertically*/
+    background-color: #f5f7fb;
+    font-family: "Inter", sans-serif;
+    padding: 20px;
+}
+
+main {
+    width: 100%;
+    max-width: 500px;
+    background-color: white;
+    padding: 2rem;
+    border-radius: 16px;
+    box-shadow:
+        0
+        /* horizontal offset */
+        10px
+        /* vertical offset */
+        30px
+        /* blur radius */
+        rgba(0, 0, 0, 0.08)
+        /* color */
+}
+
+/* #start-btn{
+    background-color: #2563eb;
+    color: #ffffff;
+    font-weight: 600;
+    padding: 12px 24px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+#start-btn:hover{
+    background-color: #1d4ed8;
+} */
+
+.option-btn{
+    display: block; /* to make the button take its own line*/
+    width: 100%;
+    padding: 15px 20px;
+    /* margin-top: 12px; */
+    background-color: #ffffff;
+    border: 1px solid #e5e7eb;
+    border-radius: 8px;
+    font-size: 16px;
+    text-align: left;
+    cursor: pointer;
+    transition:
+        background-color 0.2s ease,
+        border-color 0.2s ease;
+}
+
+.option-btn:hover {
+    background-color: #f0f4f8; /* Very light blue/grey on hover */
+    border-color: #d0d0d0; /* Slightly darker border on hover */
+}
+
+.option-btn:disabled{  /*for disabled button after one button get's clicked*/
+    cursor: not-allowed;
+    opacity: 0.8;
+}
+
+/* for the correct which will show PASS turn it green.*/
+.correct{
+    background-color: #16a34a;
+    color: white;
+    border-color: #16a34a;
+}
+
+.wrong{
+    background-color: #dc2626;
+    color: white;
+    border-color: #dc2626;
+}
+
+#progress{
+    color: #6b7280;
+    font-size: 14px;
+    font-weight: 500;
+    margin-bottom: 12px;
+}
+
+#question{
+    font-size: 28px;
+    font-weight: 700;
+    color: #1f2937;
+    margin-bottom: 24px;
+    line-height: 1.4;
+}
+
+#options{
+    display:flex;
+    flex-direction:column;
+    gap:12px;
+}
+
+#result-title{
+    text-align: center;
+    font-size: 2rem;
+    color: #1f2937;
+    margin-bottom: 2rem;
+}
+
+.result-card{
+    background-color: #f9fafb;
+    border-radius: 12px;
+    padding: 1.5rem;
+    margin-bottom: 2rem;
+    text-align:center;
+
+}
+
+#final-score{
+    font-size: 1.5rem;
+    font-weight: 700;
+    margin-bottom: 1rem;
+}
+
+#percentage{
+    font-size: 1.2rem;
+    color: #4b5563;
+    margin-bottom: 1rem;
+}
+
+#status{
+    font-size: 1.2rem;
+    font-weight: 700;
+}
+
+.pass{
+    color:#16a34a; ;
+}
+
+.fail{
+    color: #dc2626;
+}
+
+.result-card p{
+    line-height:1.8;
+}
+
+#start-btn,
+#restart-btn{
+    margin-top:20px;
+}
