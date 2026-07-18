@@ -193,4 +193,4 @@ This project is open source and available under the **MIT License**.
 
 This was my first complete JavaScript project. Instead of following a step-by-step tutorial, I focused on understanding the reasoning behind each implementation decision, including state management, DOM rendering, reusable CSS, and function responsibilities.
 
-This project helped me build confidence in creating interactive web applications using only Vanilla JavaScript and prepared me for more advanced frontend projects involving APIs, asynchronous programming, and React.
+This project helped me build confidence in creating interactive web applications using only Vanilla JavaScript and prepared me for more advanced frontend projects involving APIs, asynchronous programming, and React. I am going to start React projects very soon.
